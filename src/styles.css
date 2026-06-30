@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap");
+
+body,
+html {
+    margin: 0;
+    padding: 0;
+    background: black;
+    color: whitesmoke;
+    font-family: "Figtree";
+}
+
+#container {
+    height: 100vh;
+}
+
+#main {
+    display: grid;
+    grid-template-rows: 1fr;
+    height: 100%;
+}
+
+#timer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#timer {
+    font-weight: bolder;
+    font-size: 500%;
+}
